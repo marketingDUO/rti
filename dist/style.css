@@ -105,3 +105,24 @@ nav{gap:clamp(16px,2.1vw,36px)}.subbar{background:#eaf6f6}.subbar .wrap{display:
 @media(max-width:1120px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:880px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.shopintro .wrap{flex-direction:column;align-items:flex-start}}
 @media(max-width:560px){.products{grid-template-columns:1fr}.store dialog{padding:30px 18px}.account .btn{padding:0 12px;font-size:.9rem}.shopintro .wrap{padding:30px 0}}
+
+/* Generated illustrative photographs and cookie acknowledgement */
+.hero{position:relative}
+.ai-photo{position:relative;min-width:0}
+.ai-photo img{width:100%;display:block}
+.ai-badge{position:absolute;bottom:13px;right:13px;z-index:1;background:rgba(5,35,43,.83);color:#fff;font-size:12px;line-height:1.2;font-weight:600;letter-spacing:.015em;border:1px solid rgba(255,255,255,.38);border-radius:5px;padding:5px 8px;white-space:nowrap;box-shadow:0 2px 6px #0002}
+.hero>.ai-badge{bottom:18px;right:max(18px,4.5vw)}
+.split .ai-photo{width:100%}
+.flip .ai-photo{order:2}
+.intro .ai-photo{width:40%;flex-shrink:0}
+.intro .ai-photo img{width:100%}
+footer .cookie-settings{display:block;color:inherit;background:transparent;border:0;text-align:left;padding:0;cursor:pointer;font:inherit;line-height:inherit}
+footer .cookie-settings:hover{text-decoration:underline}
+.cookie-notice[hidden]{display:none!important}
+.cookie-notice{display:flex;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);align-items:center;gap:24px;width:min(960px,calc(100% - 32px));background:white;color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:14px;box-shadow:0 12px 50px #082e3840;z-index:9999;padding:24px 28px}
+.cookie-notice h2{margin:0 0 7px;font-size:1.3rem;letter-spacing:-.02em;line-height:1.2}
+.cookie-notice p{font-size:.94rem;line-height:1.5;margin:0}
+.cookie-notice a{color:var(--teal);text-decoration:underline}
+.cookie-notice .btn{display:inline-flex;flex-shrink:0;border:0;cursor:pointer;font:inherit;font-weight:700;white-space:nowrap}
+.cookie-notice .btn:focus-visible,footer .cookie-settings:focus-visible{outline:2px solid #009ba9;outline-offset:4px}
+@media(max-width:740px){.hero>.ai-badge{top:12px;bottom:auto;right:12px}.intro .ai-photo{width:100%}.flip .ai-photo{order:0}.cookie-notice{bottom:12px;padding:17px 19px;flex-direction:column;align-items:stretch;gap:13px}.cookie-notice .btn{justify-content:center}.cookie-notice p{font-size:.89rem}}
