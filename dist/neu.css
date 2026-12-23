@@ -40,3 +40,10 @@
 #reader.large .book{width:220%;max-width:2640px}
 #reader.large .book.single{width:180%;max-width:1320px}
 @media(max-width:740px){.enquiry{grid-template-columns:1fr;gap:20px;padding:35px 0}.enquiry form{grid-template-columns:1fr;padding:18px}.book.single,.expanded .book.single{width:100%}.booktools{gap:6px}.booktools button,.booktools a{padding:9px;font-size:.9rem}#reader{padding:9px}#reader.large .book.single{width:240%}.booktools label{font-size:.9rem}#au-hinweis .choices{flex-direction:column}}
+
+.vari summary{cursor:pointer;color:var(--teal);font-weight:650;margin-bottom:6px}
+.vari[open]{font-size:.92rem;line-height:1.55;max-height:230px;overflow:auto}
+.card .safety{font-size:.82rem;line-height:1.4;margin:8px 0}
+.card .body{overflow-wrap:anywhere}
+#anfrage form>*{min-width:0}
+#anfrage select{max-width:100%}

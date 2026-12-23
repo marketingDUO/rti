@@ -1,6 +1,6 @@
 (()=>{
 const block=document.getElementById('anfrage'),form=block.querySelector('form'),fields=form.elements,params=new URLSearchParams(location.search);
-const product=window.auswahl.find(x=>x.id===params.get('artikel')), brand=window.marken[params.get('marke')];
+const product=window.auswahl.find(x=>x.id===params.get('artikel')?.replace(/^hypool-/,'highclean-')), brand=window.marken[params.get('marke')];
 const type=params.get('anfrage')==='bestellung'?'Artikelanfrage':'Beratungsanfrage';
 if(product||typeof brand==='string'){
  const item=product?product.name:brand;
